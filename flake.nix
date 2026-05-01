@@ -11,7 +11,7 @@
       forAllSystems = genAttrs systems.flakeExposed;
     in
     {
-      overlays.default = final: prev: { lxgw-fonts = (import ./default.nix { inherit final; }).default; };
+      overlays.default = final: prev: { lxgw-fonts = (import ./default.nix { pkgs = prev; }).default; };
 
       packages = forAllSystems (
         system:
