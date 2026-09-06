@@ -1,83 +1,83 @@
 {
   "LxgwNeoZhiSong": {
-    "version": "v1.061",
+    "version": "v1.067",
     "sources": {
       "LXGWNeoZhiSong": {
-        "url": "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.061/LXGWNeoZhiSong.ttf",
-        "sha256": "f6282228285bcaac0699bff68f4d5aff50bde784ca10b017ae2762fea9e59c63"
+        "url": "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.067/LXGWNeoZhiSong.ttf",
+        "sha256": "32b398f9c6278c4ed34f413077add2c2f3c84034d463af2b9cb98f12c4c2c6cd"
       },
       "LXGWNeoZhiSongPlus": {
-        "url": "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.061/LXGWNeoZhiSongPlus.ttf",
-        "sha256": "cc2cda4de2963090b1d6caaf5572140865c901e9a4480c7382b5c6b31d6f3bc3"
+        "url": "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.067/LXGWNeoZhiSongPlus.ttf",
+        "sha256": "639595c65001872d0da16dacaeb7de3ba396c64c37b70a16feb1536091bb6c1f"
       }
     }
   },
   "LxgwNeoXiHei": {
-    "version": "v1.242",
+    "version": "v1.305",
     "sources": {
       "LXGWNeoXiHei": {
-        "url": "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.242/LXGWNeoXiHei.ttf",
-        "sha256": "0124410269436b64263573bab7fb97aeac3dad932079d9e8c42708c6a1330bf8"
+        "url": "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.305/LXGWNeoXiHei.ttf",
+        "sha256": "893cfbec604768f03785ab4f369508de68c274273359a5cadee17e2852975d5c"
       },
       "LXGWNeoXiHeiPlus": {
-        "url": "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.242/LXGWNeoXiHeiPlus.ttf",
-        "sha256": "b2da2b1060989201baca3806c119f5e37ef3ab586997435d366b7ef23d2e6a6f"
+        "url": "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.305/LXGWNeoXiHeiPlus.ttf",
+        "sha256": "68261add407bd795c040fe662b7e21e5a766acc9a534c393473f8a972c5ed224"
       }
     }
   },
   "LxgwNeoXiZhi-Screen": {
-    "version": "26.02.27",
+    "version": "26.08.21",
     "sources": {
       "LXGWNeoXiHeiScreen": {
-        "url": "https://github.com/lxgw/LxgwNeoXiZhi-Screen/releases/download/26.02.27/LXGWNeoXiHeiScreen.ttf",
-        "sha256": "8c2ad301a1633938b04093e7473d1cf9ec6fe7194cdf1886d8244363fb96f6c6"
+        "url": "https://github.com/lxgw/LxgwNeoXiZhi-Screen/releases/download/26.08.21/LXGWNeoXiHeiScreen.ttf",
+        "sha256": "6f69412d8307c055b7f247e67669b0e4ab4b79bf199fe58ee93545429b586092"
       },
       "LXGWNeoXiHeiScreenFull": {
-        "url": "https://github.com/lxgw/LxgwNeoXiZhi-Screen/releases/download/26.02.27/LXGWNeoXiHeiScreenFull.ttf",
-        "sha256": "18a302045e147451abfb8864739f7eb7417ed4fd3c0ccbbbed0331348f44d850"
+        "url": "https://github.com/lxgw/LxgwNeoXiZhi-Screen/releases/download/26.08.21/LXGWNeoXiHeiScreenFull.ttf",
+        "sha256": "22150f8ffe4f0c1cfd9f4f97798c22f18dd2ec6b166c24f2c164442ca2e9a258"
       },
       "LXGWNeoZhiSongScreen": {
-        "url": "https://github.com/lxgw/LxgwNeoXiZhi-Screen/releases/download/26.02.27/LXGWNeoZhiSongScreen.ttf",
-        "sha256": "53d17e0b85be830f83554c9368f1d734af4f604c37d8d7a392e23ff5e9008015"
+        "url": "https://github.com/lxgw/LxgwNeoXiZhi-Screen/releases/download/26.08.21/LXGWNeoZhiSongScreen.ttf",
+        "sha256": "4e071b63ee221e72309ec720259f264024336991d1ee0bce42e80d1fb3855a1c"
       },
       "LXGWNeoZhiSongScreenFull": {
-        "url": "https://github.com/lxgw/LxgwNeoXiZhi-Screen/releases/download/26.02.27/LXGWNeoZhiSongScreenFull.ttf",
-        "sha256": "e465d516a58631e15d0cd90084bbf7f6e67e806f9749cb6b6b67bf02c61af302"
+        "url": "https://github.com/lxgw/LxgwNeoXiZhi-Screen/releases/download/26.08.21/LXGWNeoZhiSongScreenFull.ttf",
+        "sha256": "9d0480804b179037e8b50fab8e4e8ec5139d62d233fd2a778905c72e4dc9f417"
       }
     }
   },
   "LxgwXiHei": {
-    "version": "v0.527",
+    "version": "v1.001",
     "sources": {
       "LXGWXiHeiCL": {
-        "url": "https://github.com/lxgw/LxgwXiHei/releases/download/v0.527/LXGWXiHeiCL.ttf",
-        "sha256": "eea8fb5cbad591269b0d07d413c91b0afaf7601d608d97d51cc04187b77c2742"
+        "url": "https://github.com/lxgw/LxgwXiHei/releases/download/v1.001/LXGWXiHeiCL.ttf",
+        "sha256": "da5de5e1c742864fd41634ad12c76eeea047a135a04b7695e6ec702b0126bdcd"
       },
       "LXGWXiHeiMN": {
-        "url": "https://github.com/lxgw/LxgwXiHei/releases/download/v0.527/LXGWXiHeiMN.ttf",
-        "sha256": "d5c3094004e3e8b19ec0f926db5221ff86125832e7393558458ec10cb0475357"
+        "url": "https://github.com/lxgw/LxgwXiHei/releases/download/v1.001/LXGWXiHeiMN.ttf",
+        "sha256": "e29b6388cff06d2c9f665a5f8bb2e2d832793a4f3a5aeaeb74622bf14a27eb5b"
       }
     }
   },
   "LxgwZhiSong": {
-    "version": "v0.527",
+    "version": "v1.001",
     "sources": {
       "LXGWZhiSongCL": {
-        "url": "https://github.com/lxgw/LxgwZhiSong/releases/download/v0.527/LXGWZhiSongCL.ttf",
-        "sha256": "d23e4a82d3658c116eb063696006ed9f89cc07e7a2c847fd53e3449ef0c8bbb7"
+        "url": "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.001/LXGWZhiSongCL.ttf",
+        "sha256": "dd46426e6f8cbe386fbf1f5b3cc708c1e689d8ef52048d6f8f9fbf7e020f1429"
       },
       "LXGWZhiSongMN": {
-        "url": "https://github.com/lxgw/LxgwZhiSong/releases/download/v0.527/LXGWZhiSongMN.ttf",
-        "sha256": "3669212f03c6722346aea641bc36c4b6007b824980a6ed2bb41646fc12f73394"
+        "url": "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.001/LXGWZhiSongMN.ttf",
+        "sha256": "055708c4497a0f4678e18a7bb933a51389f377e2af3e52896002a379fdd28745"
       }
     }
   },
   "NeoXiHei-Code": {
-    "version": "v1.242",
+    "version": "v1.305",
     "sources": {
       "NeoXiHeiCode-Regular": {
-        "url": "https://raw.githubusercontent.com/lxgw/NeoXiHei-Code/refs/tags/v1.242/NeoXiHeiCode-Regular.ttf",
-        "hash": "sha256-pdBUKQkH8ahuEkcErY1KrNfC8dcZqYwFfX7CeFudtuk="
+        "url": "https://raw.githubusercontent.com/lxgw/NeoXiHei-Code/refs/tags/v1.305/NeoXiHeiCode-Regular.ttf",
+        "hash": "sha256-yHuVuliUgpvUtpKnn78mIuRCXnJFB8K/eGIA9EK2LC8="
       }
     }
   }
