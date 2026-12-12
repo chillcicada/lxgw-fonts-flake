@@ -76,7 +76,12 @@ let
     neoxihei-code = {
       fontName = "NeoXiHeiCode-Regular";
       repoName = "NeoXiHei-Code";
-      meta.description = "NeoXiHei font merged with M+ 1m for programming use";
+      meta.description = "Chinese sans-serif font derived from IPAex Gothic (monospaced)";
+    };
+    xihei-code = {
+      fontName = "XiHeiCode-Regular";
+      repoName = "XiHei-Code";
+      meta.description = "Chinese sans-serif font derived from IPAex Gothic (monospaced)";
     };
   };
 in

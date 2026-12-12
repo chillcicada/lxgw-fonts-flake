@@ -1,27 +1,19 @@
 {
   "Pengli": {
-    "version": "v1.033",
+    "version": "v1.034",
     "sources": {
       "PengliWenKai-Regular": {
-        "url": "https://github.com/lxgw/Pengli/releases/download/v1.033/PengliWenKai-Regular.ttf",
-        "sha256": "4ef70f5ba372d2da3a6767302cca516768f8c75c5c0a9b3e455216f3a8156edc"
+        "url": "https://github.com/lxgw/Pengli/releases/download/v1.034/PengliWenKai-Regular.ttf",
+        "sha256": "e82c946916526f6d30b8fccd137c2768b02a03813b367d4c87b88ec135750d1a"
       }
     }
   },
   "LxgwZhenKai": {
-    "version": "v0.825",
+    "version": "v0.828",
     "sources": {
-      "LXGWZhenKaiGB-Regular": {
-        "url": "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.825/LXGWZhenKaiGB-Regular.ttf",
-        "sha256": "40876902a7ce25268ab710ad8fe6e2b63bc002aa4b68d22fd45fc1243726ced5"
-      },
       "LXGWZhenKaiSlabGB-Regular": {
-        "url": "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.825/LXGWZhenKaiSlabGB-Regular.ttf",
-        "sha256": "086fa66af57b7a0d7a007067097cd1ac27eb8b8db810fb83ac3de620be1eb3a1"
-      },
-      "ZhenKai_GBK-Regular": {
-        "url": "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.825/ZhenKai_GBK-Regular.ttf",
-        "sha256": "8217851ebde124aa84ae754a4c1d56f418da62447667a86a4ab4b8b62b657b1b"
+        "url": "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf",
+        "sha256": "0080f74d986f5f232bad9815c947fa68916edcf17c3ffbaf6a2f72021312034c"
       }
     }
   },
@@ -56,48 +48,108 @@
     }
   },
   "LxgwBright": {
-    "version": "v5.528",
+    "version": "26.10.22",
     "sources": {
       "LXGWBright": {
-        "url": "https://github.com/lxgw/LxgwBright/releases/download/v5.528/LXGWBright.7z",
-        "sha256": "a476ba9620dce0fbba7522fe578ed5cc7ba14518363612af583fe07ea33973ea"
+        "url": "https://github.com/lxgw/LxgwBright/releases/download/26.10.22/LXGWBright.7z",
+        "sha256": "cbd632f0c0f08f111329cbb0fc63cdec28be89cced3533b2c00f05e8eaf237fb"
       },
       "LXGWBrightGB": {
-        "url": "https://github.com/lxgw/LxgwBright/releases/download/v5.528/LXGWBrightGB.7z",
-        "sha256": "c0b23b1338b06166b8f4ba9b3319b0dc49fc0ca25603fe8ea1f4b8cd6f7bed9a"
+        "url": "https://github.com/lxgw/LxgwBright/releases/download/26.10.22/LXGWBrightGB.7z",
+        "sha256": "3775defd86a0bbc832dc68e9fee2a0e2ebb010ea83721db96ab0fdcfd03359f0"
       },
       "LXGWBrightTC": {
-        "url": "https://github.com/lxgw/LxgwBright/releases/download/v5.528/LXGWBrightTC.7z",
-        "sha256": "8e484d1a9d857bcad4f187ec619d34019b4df80e14f3eb9ffff157ab54aa6549"
+        "url": "https://github.com/lxgw/LxgwBright/releases/download/26.10.22/LXGWBrightTC.7z",
+        "sha256": "04ae1a08e14374badfce7e284806153c434152cbe19b524b0c92280a6d953413"
       }
     }
   },
   "LxgwBright-Code": {
-    "version": "v2.922",
+    "version": "26.10.22",
     "sources": {
       "LxgwBrightCode": {
-        "url": "https://github.com/lxgw/LxgwBright-Code/releases/download/v2.922/LxgwBrightCode.7z",
-        "sha256": "bfefc5f32132bf284a039011deabea40ba350eaab0d8629e1aa160232897d3dd"
+        "url": "https://github.com/lxgw/LxgwBright-Code/releases/download/26.10.22/LxgwBrightCode.7z",
+        "sha256": "bca15abc861b5763a0338b83ed85675384e035df2b64e314971a3bc44e45ab61"
       },
       "LxgwBrightCodeGB": {
-        "url": "https://github.com/lxgw/LxgwBright-Code/releases/download/v2.922/LxgwBrightCodeGB.7z",
-        "sha256": "316774d770b3387ef797f469402e0460b1f8a6c35cab0f261ae0ecb8c9b3892b"
+        "url": "https://github.com/lxgw/LxgwBright-Code/releases/download/26.10.22/LxgwBrightCodeGB.7z",
+        "sha256": "fc266a22286aa2e90923a29c49645ca08201ea160ab8c0d6110450ed356ac68f"
       },
       "LxgwBrightCodeNF": {
-        "url": "https://github.com/lxgw/LxgwBright-Code/releases/download/v2.922/LxgwBrightCodeNF.7z",
-        "sha256": "21bcbb488f6511ca29627be6924f0d62bb09d744d4f9424b6a65979171c4d192"
+        "url": "https://github.com/lxgw/LxgwBright-Code/releases/download/26.10.22/LxgwBrightCodeNF.7z",
+        "sha256": "5e452a94ded7991561b8af1cf3539a1058d87001416d2ea3a15d608fec316d19"
       },
       "LxgwBrightCodeNFGB": {
-        "url": "https://github.com/lxgw/LxgwBright-Code/releases/download/v2.922/LxgwBrightCodeNFGB.7z",
-        "sha256": "21d7791bc67b24f9ba6d3220054c88d195df7e312a118f1812db0769ac45892f"
+        "url": "https://github.com/lxgw/LxgwBright-Code/releases/download/26.10.22/LxgwBrightCodeNFGB.7z",
+        "sha256": "aebe4cc126533353c67a5a14ba4e7512342fa39d53731deeb503cc2bc2cce3be"
       },
       "LxgwBrightCodeNFTC": {
-        "url": "https://github.com/lxgw/LxgwBright-Code/releases/download/v2.922/LxgwBrightCodeNFTC.7z",
-        "sha256": "eee88c84ad55a266e0b6a0690a1df213178cb92640d61f97cc44927ff11c8a07"
+        "url": "https://github.com/lxgw/LxgwBright-Code/releases/download/26.10.22/LxgwBrightCodeNFTC.7z",
+        "sha256": "96f25051b62ca37184024a2e980d56c01ba998d57a27ad3dc5c58e420b929eaa"
       },
       "LxgwBrightCodeTC": {
-        "url": "https://github.com/lxgw/LxgwBright-Code/releases/download/v2.922/LxgwBrightCodeTC.7z",
-        "sha256": "97bf718053e01f6cfc238bcf225d2ca3f11d7bb871773771ac8eb01d733eb059"
+        "url": "https://github.com/lxgw/LxgwBright-Code/releases/download/26.10.22/LxgwBrightCodeTC.7z",
+        "sha256": "165c47a5b2ef6ab9d62de769ac1725e04285c20c71e88a822c220528811cb9c6"
+      }
+    }
+  },
+  "LxgwMarkerGothicKR": {
+    "version": "v1.002",
+    "sources": {
+      "LXGWMarkerGothicKR-Regular": {
+        "url": "https://github.com/lxgw/LxgwMarkerGothicKR/releases/download/v1.002/LXGWMarkerGothicKR-Regular.ttf",
+        "sha256": "4ff80f34b1679fd4a84eae9dcaaff5d181599a46a9d27be665ba5db54c489810"
+      }
+    }
+  },
+  "LxgwSeal": {
+    "version": "v0.001-alpha.10.8",
+    "sources": {
+      "LXGWSeal-Regular": {
+        "url": "https://github.com/lxgw/LxgwSeal/releases/download/v0.001-alpha.10.8/LXGWSeal-Regular.ttf",
+        "sha256": "06100c9d0afd79612dc0cf7ef8ddef997cce4ec22bf7d93f7cf238ca08bac29e"
+      }
+    }
+  },
+  "975Yuan": {
+    "version": "26.07.26",
+    "sources": {
+      "LXGW975YuanSC-400W": {
+        "url": "https://github.com/lxgw/975Yuan/releases/download/26.07.26/LXGW975YuanSC-400W.ttf",
+        "sha256": "d14f5a453a221525f0db4887412712cbc03a84d0dc44ce2d22d51d1c136ed9a1"
+      },
+      "LXGW975YuanSC-500W": {
+        "url": "https://github.com/lxgw/975Yuan/releases/download/26.07.26/LXGW975YuanSC-500W.ttf",
+        "sha256": "f2ab724d799497b9eafed501528fbc15ba6987769b767ab450ee28f7b81bb4d8"
+      },
+      "LXGW975YuanSC-700W": {
+        "url": "https://github.com/lxgw/975Yuan/releases/download/26.07.26/LXGW975YuanSC-700W.ttf",
+        "sha256": "f392de4cba941f3c44c7770cfed7ac3c658b46b7e3a4b2546fe155010109d403"
+      }
+    }
+  },
+  "975Hei": {
+    "version": "26.06.20",
+    "sources": {
+      "LXGW975HeiSC-200W": {
+        "url": "https://github.com/lxgw/975Hei/releases/download/26.06.20/LXGW975HeiSC-200W.ttf",
+        "sha256": "9f1b87c3c5284127f8177aa514763a6477ea253b1ee4b059233a2b31be9b7ec0"
+      },
+      "LXGW975HeiSC-300W": {
+        "url": "https://github.com/lxgw/975Hei/releases/download/26.06.20/LXGW975HeiSC-300W.ttf",
+        "sha256": "520f912681a7b6cccf9b5005cc26171327ad35130d43d304524447517db6b0a9"
+      },
+      "LXGW975HeiSC-400W": {
+        "url": "https://github.com/lxgw/975Hei/releases/download/26.06.20/LXGW975HeiSC-400W.ttf",
+        "sha256": "a66482e17172b4bf989bbf7e6cdaaaa83e5f15d6ff621ef9034bdbbef4ba0466"
+      },
+      "LXGW975HeiSC-500W": {
+        "url": "https://github.com/lxgw/975Hei/releases/download/26.06.20/LXGW975HeiSC-500W.ttf",
+        "sha256": "798125d2b914418deabee1d0d6adda7e227e5f349eacd05b9fa1f73eb21b31b0"
+      },
+      "LXGW975HeiSC-700W": {
+        "url": "https://github.com/lxgw/975Hei/releases/download/26.06.20/LXGW975HeiSC-700W.ttf",
+        "sha256": "2fc11d97c7ccf071605a89019f3bd66b4a64d47ed94a09c66c0af7ffd01c9861"
       }
     }
   },
@@ -106,24 +158,24 @@
     "sources": {
       "FusionKai": {
         "url": "https://github.com/lxgw/FusionKai/archive/refs/tags/v24.134.tar.gz",
-        "hash": "sha256-Xmiuog04fxQjAPBOq1kc+lyX2WsfNWDCCeG6eE2FMno="
+        "sha256": "5e68aea20d387f142300f04eab591cfa5c97d96b1f3560c209e1ba784d85327a"
       },
       "FusionKaiJ-Regular": {
         "url": "https://raw.githubusercontent.com/lxgw/FusionKai/refs/tags/v24.134/FusionKaiJ-Regular.ttf",
-        "hash": "sha256-/U6wWorhSAlXv+A3Jyi/3hFxAVx0saw0nIia50B1EBg="
+        "sha256": "fd4eb05a8ae1480957bfe0372728bfde1171015c74b1ac349c889ae740751018"
       },
       "FusionKaiT-Regular": {
         "url": "https://raw.githubusercontent.com/lxgw/FusionKai/refs/tags/v24.134/FusionKaiT-Regular.ttf",
-        "hash": "sha256-MEOnY3/dXjrh1V7mggtBOWx9ct4FdbiknCTQkFP19UI="
+        "sha256": "3043a7637fdd5e3ae1d55ee6820b41396c7d72de0575b8a49c24d09053f5f542"
       }
     }
   },
   "LxgwMarkerGothic": {
-    "version": "v1.003",
+    "version": "v1.013",
     "sources": {
       "LXGWMarkerGothic-Regular": {
-        "url": "https://raw.githubusercontent.com/lxgw/LxgwMarkerGothic/refs/tags/v1.003/fonts/ttf/LXGWMarkerGothic-Regular.ttf",
-        "hash": "sha256-387yB0/NZpWovRKP4aGpbDdrY2Fxp5hbaDZEgiG1qHo="
+        "url": "https://raw.githubusercontent.com/lxgw/LxgwMarkerGothic/refs/tags/v1.013/fonts/ttf/LXGWMarkerGothic-Regular.ttf",
+        "sha256": "04fb5eb130519fc590cdfc317f03a8892fdc2dada180332a879012a74172998a"
       }
     }
   }

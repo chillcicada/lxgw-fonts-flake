@@ -5,7 +5,7 @@ set -euo pipefail
 
 cd $(readlink -e $(dirname "${BASH_SOURCE[0]}"))
 
-repos=("LxgwNeoZhiSong" "LxgwNeoXiHei" "LxgwNeoXiZhi-Screen" "LxgwXiHei" "LxgwZhiSong")
+repos=("LxgwNeoZhiSong" "LxgwNeoXiHei" "LxgwNeoXiZhi-Screen" "LxgwXiHei" "LxgwZhiSong" "NeoXiHei-Code")
 
 {
   for repo in "${repos[@]}"; do
@@ -30,23 +30,4 @@ repos=("LxgwNeoZhiSong" "LxgwNeoXiHei" "LxgwNeoXiZhi-Screen" "LxgwXiHei" "LxgwZh
       }
     ' <<<"$latest_release_info"
   done
-
-  neoxihei_code_version=$(curl -s ${GITHUB_TOKEN:+ -H "Authorization: Bearer $GITHUB_TOKEN"} https://api.github.com/repos/lxgw/NeoXiHei-Code/releases/latest | jq -r '.tag_name')
-  neoxihei_code_url="https://raw.githubusercontent.com/lxgw/NeoXiHei-Code/refs/tags/${neoxihei_code_version}/NeoXiHeiCode-Regular.ttf"
-  neoxihei_code_hash=$(nix-prefetch-url --name "NeoXiHeiCode-Regular-${neoxihei_code_version}" "$neoxihei_code_url")
-  neoxihei_code_hash=$(nix-hash --to-sri --type sha256 "$neoxihei_code_hash")
-
-  cat <<EOF
-{
-  "NeoXiHei-Code": {
-    "version": "$neoxihei_code_version",
-    "sources": {
-      "NeoXiHeiCode-Regular": {
-        "url": "$neoxihei_code_url",
-        "hash": "$neoxihei_code_hash"
-      }
-    }
-  }
-}
-EOF
 } | jq -s 'add' > "sources.json"

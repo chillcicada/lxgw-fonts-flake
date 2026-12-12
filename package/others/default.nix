@@ -14,21 +14,13 @@ let
       repoName = "Pengli";
       meta.description = "Open-source Chinese font derived from LXGW WenKai font based on GB/Z 40637-2021 Standard";
     };
-    zhenkai-gb = {
-      fontName = "LXGWZhenKaiGB-Regular";
-      repoName = "LxgwZhenKai";
-      meta.description = "LXGW WenKai font bold derivative open-source Simplified Chinese font";
-    };
-    zhenkai-slab-gb = {
+
+    zhenkai = {
       fontName = "LXGWZhenKaiSlabGB-Regular";
       repoName = "LxgwZhenKai";
-      meta.description = "LXGW WenKai font bold derivative open-source Simplified Chinese font (slab)";
+      meta.description = "Bolder weight, AI-assisted font derived from LXGW Wenkai";
     };
-    zhenkai-gbk = {
-      fontName = "ZhenKai_GBK-Regular";
-      repoName = "LxgwZhenKai";
-      meta.description = "LXGW WenKai font bold derivative open-source Simplified Chinese font (GBK)";
-    };
+
     xiaolai = {
       fontName = "Xiaolai-Regular";
       repoName = "kose-font";
@@ -39,6 +31,7 @@ let
       repoName = "kose-font";
       meta.description = "Open-source Chinese Font derived from SetoFont";
     };
+
     yozai = {
       fontName = "Yozai-Regular";
       repoName = "yozai-font";
@@ -54,6 +47,7 @@ let
       repoName = "yozai-font";
       meta.description = "Open-source Chinese font derived from Y.OzFont";
     };
+
     bright = {
       fontName = "LXGWBright";
       repoName = "LxgwBright";
@@ -72,6 +66,7 @@ let
       suffix = "7z";
       meta.description = "LXGW WenKai font merged with Ysabeau font (TC Edition)";
     };
+
     bright-code = {
       fontName = "LxgwBrightCode";
       repoName = "LxgwBright-Code";
@@ -90,26 +85,83 @@ let
       suffix = "7z";
       meta.description = "LXGW WenKai font merged with Monaspace Argon font (TC Edition)";
     };
-    fusionkai = {
-      fontName = "FusionKai";
-      repoName = "FusionKai";
-      suffix = "tar.gz";
-      meta.description = "Open-source Chinese font derived from LXGW WenKai, iansui and Klee One";
+    bright-code-nf = {
+      fontName = "LxgwBrightCodeNF";
+      repoName = "LxgwBright-Code";
+      suffix = "7z";
+      meta.description = "LXGW WenKai font merged with Monaspace Argon font (NerdFont Edition)";
     };
-    fusionkai-jp = {
-      fontName = "FusionKaiJ-Regular";
-      repoName = "FusionKai";
-      meta.description = "Open-source Chinese font derived from LXGW WenKai TC and Klee One (JP Priority)";
+    bright-code-nf-gb = {
+      fontName = "LxgwBrightCodeNFGb";
+      repoName = "LxgwBright-Code";
+      suffix = "7z";
+      meta.description = "LXGW WenKai font merged with Monaspace Argon font (NerdFont GB Edition)";
     };
-    fusionkai-tc = {
-      fontName = "FusionKaiT-Regular";
-      repoName = "FusionKai";
-      meta.description = "Open-source Chinese font derived from LXGW WenKai GB and iansui (TC Priority)";
+    bright-code-nf-tc = {
+      fontName = "LxgwBrightCodeNFTc";
+      repoName = "LxgwBright-Code";
+      suffix = "7z";
+      meta.description = "LXGW WenKai font merged with Monaspace Argon font (NerdFont TC Edition)";
     };
+
     marker-gothic = {
       fontName = "LXGWMarkerGothic-Regular";
       repoName = "LxgwMarkerGothic";
-      meta.description = "Open-source Chinese font derived from Tanugo";
+      meta.description = "Open-source CJK font derived from Tanugo";
+    };
+
+    marker-gothic-kr = {
+      fontName = "LXGWMarkerGothicKR-Regular";
+      repoName = "LxgwMarkerGothicKR";
+      meta.description = "Open-source CJK font derived from Tanugo (Korean Edition)";
+    };
+
+    seal = {
+      fontName = "LxgwSeal-Regular";
+      repoName = "LxgwSeal";
+      meta.description = "Open-source Small Seal Script (Xiaozhuan) font, compatible with Unicode 18.0 Small Seal characters";
+    };
+
+    _975yuan = {
+      fontName = "LXGW975YuanSC-400W";
+      repoName = "975Yuan";
+      meta.description = "Chinese Font Derived from Source Han Sans, Swei Gothic, Chiron Go Round TC and WenYuan Rounded";
+    };
+    _975yuan-medium = {
+      fontName = "LXGW975YuanSC-500W";
+      repoName = "975Yuan";
+      meta.description = "Chinese Font Derived from Source Han Sans, Swei Gothic, Chiron Go Round TC and WenYuan Rounded";
+    };
+    _975yuan-bold = {
+      fontName = "LXGW975YuanSC-700W";
+      repoName = "975Yuan";
+      meta.description = "Chinese Font Derived from Source Han Sans, Swei Gothic, Chiron Go Round TC and WenYuan Rounded";
+    };
+
+    _975hei-thin = {
+      fontName = "LXGW975HeiSC-200W";
+      repoName = "975Hei";
+      meta.description = "Chinese Font Derived from Source Han Sans";
+    };
+    _975hei-light = {
+      fontName = "LXGW975HeiSC-300W";
+      repoName = "975Hei";
+      meta.description = "Chinese Font Derived from Source Han Sans";
+    };
+    _975hei = {
+      fontName = "LXGW975HeiSC-400W";
+      repoName = "975Hei";
+      meta.description = "Chinese Font Derived from Source Han Sans";
+    };
+    _975hei-medium = {
+      fontName = "LXGW975HeiSC-500W";
+      repoName = "975Hei";
+      meta.description = "Chinese Font Derived from Source Han Sans";
+    };
+    _975hei-bold = {
+      fontName = "LXGW975HeiSC-700W";
+      repoName = "975Hei";
+      meta.description = "Chinese Font Derived from Source Han Sans";
     };
   };
 in
