@@ -1,68 +1,66 @@
 {
   lib,
-  callPackage,
+  fetchurl,
   stdenvNoCC,
   installFonts,
+  p7zip,
 }:
 
 let
-  root = ./.;
+  srcs = lib.importJSON ./sources.json;
+  fonts = lib.importJSON ./fonts.json;
 
   mkLxgwFont =
-    args@{
+    {
       name,
       fontName,
       repoName,
+      license,
+      description,
       suffix ? "ttf",
       ...
     }:
-    stdenvNoCC.mkDerivation (
-      {
-        pname = "lxgw-${name}";
+    stdenvNoCC.mkDerivation {
+      pname = "lxgw-${lib.removePrefix "_" name}";
 
-        dontUnpack = suffix == "ttf";
-        dontPatch = true;
-        dontConfigure = true;
-        dontBuild = true;
-        dontFixup = true;
+      version = lib.removePrefix "v" srcs.${repoName}.version;
+      src = fetchurl srcs.${repoName}.sources.${fontName};
 
-        nativeBuildInputs = [ installFonts ] ++ (args.nativeBuildInputs or [ ]);
+      dontUnpack = suffix == "ttf";
+      dontPatch = true;
+      dontConfigure = true;
+      dontBuild = true;
+      dontFixup = true;
 
-        dontInstallFonts = true;
+      nativeBuildInputs = [ installFonts ] ++ (lib.optionals (suffix == "7z") [ p7zip ]);
 
-        # installFont does not support single font file
-        installPhase = ''
-          runHook preInstall
-          ${
-            if suffix == "ttf" then
-              "install -Dm644 $src $out/share/fonts/truetype/${fontName}.ttf"
-            else
-              "installFont ttf $out/share/fonts/truetype/${fontName}"
-          }
-          runHook postInstall
-        '';
+      dontInstallFonts = true;
 
-        meta = {
-          homepage = "https://github.com/lxgw/${repoName}";
-          platforms = lib.platforms.all;
+      installPhase = ''
+        runHook preInstall
+        ${
+          if suffix == "ttf" then
+            "install -Dm644 $src $out/share/fonts/truetype/${fontName}.ttf"
+          else
+            "installFont ttf $out/share/fonts/truetype/${fontName}"
         }
-        // (args.meta or { });
-      }
-      // (removeAttrs args [
-        "name"
-        "suffix"
-        "fontName"
-        "repoName"
-      ])
-    );
+        runHook postInstall
+      '';
 
-  call = name: callPackage (root + "/${name}") { inherit mkLxgwFont; };
+      passthru.updateScript = ./update.sh;
+
+      meta = {
+        inherit description;
+        homepage = "https://github.com/lxgw/${repoName}";
+        license = lib.licenses.${license};
+        platforms = lib.platforms.all;
+      };
+    };
+
+  lxgwFonts = lib.pipe fonts [
+    (map (font: lib.nameValuePair font.name (mkLxgwFont font)))
+    builtins.listToAttrs
+  ];
 in
 
-builtins.foldl' (acc: name: acc // (call name)) { } (
-  lib.pipe root [
-    builtins.readDir
-    (lib.filterAttrs (_: type: type == "directory"))
-    builtins.attrNames
-  ]
-)
+lxgwFonts
